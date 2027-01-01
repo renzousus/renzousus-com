@@ -36,12 +36,13 @@
 
   /* ---------- hero ---------- */
   .hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;overflow:hidden}
-  .hero .bg{position:absolute;inset:0;background:url('images/hero-1920x1080.png') center 40%/cover no-repeat}
+  .hero .bg{position:absolute;inset:0;background:url('images/vista.png') center 40%/cover no-repeat}
   .hero .veil{position:absolute;inset:0;background:
       linear-gradient(180deg, rgba(18,16,14,.18) 0%, rgba(18,16,14,0) 24%, rgba(18,16,14,.42) 62%, var(--char) 97%),
       radial-gradient(80% 70% at 10% 100%, rgba(18,16,14,.78) 0%, rgba(18,16,14,0) 60%)}
   .hero .inner{position:relative;z-index:2;width:100%;padding:140px 0 64px}
   .hero .kicker{letter-spacing:.42em;text-transform:uppercase;font-family:'Cinzel',serif;font-size:.72rem;color:var(--amber);margin-bottom:18px;text-shadow:0 2px 12px rgba(0,0,0,.9)}
+  .hero .title{font-family:'Cinzel',serif;font-weight:900;font-size:clamp(1.5rem,9vw,5.4rem);letter-spacing:.05em;line-height:1.04;color:var(--amber);text-shadow:0 2px 30px rgba(0,0,0,.85),0 0 70px rgba(217,164,65,.3);margin-bottom:16px}
   .hero img.mark{width:min(620px,88vw);display:block;margin-bottom:14px;filter:drop-shadow(0 6px 34px rgba(0,0,0,.8))}
   .hero .tag{font-size:clamp(1.02rem,2.2vw,1.3rem);font-style:italic;color:var(--stone);max-width:56ch;text-shadow:0 2px 18px rgba(0,0,0,.9)}
   .hero .row{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:30px}
@@ -132,6 +133,7 @@
   <div class="bg"></div><div class="veil"></div>
   <div class="wrap inner">
     <div class="kicker">A ruined-cathedral blink runner · Free in Fortnite</div>
+    <h1 class="title">BLINKWARDEN</h1>
     <p class="tag">The nave fell. The wardens did not move. Between their vigil, something opens — and you go through it.</p>
     <div class="row" id="play">
       <a class="btn primary" href="#play" title="Island code revealed at publish">Play free on Fortnite</a>
