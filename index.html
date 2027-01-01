@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>renzousus.com — games, levels &amp; light</title>
+<meta name="description" content="The creative desk of Renzo Palmisano — games, levels and light. Blinkwarden, INVERT, Fading Light, and lighting tutorials.">
+<meta property="og:title" content="renzousus.com">
+<meta property="og:description" content="Games, levels and light — the creative desk of Renzo Palmisano.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://renzousus.com/">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  :root{
+    --bg:#0c0a06; --fg:#c8a45c; --dim:#6b5a35; --amber:#f0d08a; --line:#2e2615;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--fg);font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;line-height:1.6;-webkit-font-smoothing:antialiased;min-height:100vh}
+  a{color:inherit;text-decoration:none}
+  .crt{position:fixed;inset:0;pointer-events:none;z-index:5;
+    background:repeating-linear-gradient(0deg,rgba(0,0,0,.22) 0 1px,transparent 1px 3px);}
+  .vignette{position:fixed;inset:0;pointer-events:none;z-index:6;
+    background:radial-gradient(120% 120% at 50% 50%,transparent 60%,rgba(0,0,0,.55));}
+  .wrap{max-width:720px;margin:0 auto;padding:28px 24px 60px;position:relative;z-index:2}
+  .sysbar{display:flex;justify-content:space-between;border:1px solid var(--line);padding:8px 14px;font-size:.78rem;color:var(--dim);margin-bottom:40px}
+  .sysbar .up{color:var(--amber)}
+  h1{font-size:clamp(1.6rem,5vw,2.4rem);letter-spacing:.08em;text-shadow:0 0 10px rgba(200,164,92,.45);margin-bottom:6px}
+  .cursor{display:inline-block;width:.6em;height:1.1em;background:var(--fg);vertical-align:text-bottom;animation:blink 1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+  .tagline{color:var(--dim);font-size:.85rem;letter-spacing:.14em;margin-bottom:36px}
+  .menu{list-style:none;margin-bottom:28px}
+  .item{padding:9px 12px;margin:2px 0;border:1px solid transparent;cursor:pointer;transition:.12s;font-size:.95rem}
+  .item .ptr{visibility:hidden}
+  .item.sel{background:rgba(200,164,92,.1);border-color:var(--line);text-shadow:0 0 8px rgba(200,164,92,.5)}
+  .item.sel .ptr{visibility:visible}
+  .item .dim{color:var(--dim)}
+  .hint{color:var(--dim);font-size:.78rem;letter-spacing:.1em;margin-bottom:36px}
+  .stats{border:1px solid var(--line);padding:10px 14px;font-size:.8rem;color:var(--dim);display:flex;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+  .stats b{color:var(--amber);font-weight:400}
+  footer{border-top:1px solid var(--line);padding-top:18px;font-size:.78rem;color:var(--dim)}
+  footer a{color:var(--fg)}
+  footer a:hover{text-shadow:0 0 8px rgba(200,164,92,.6)}
+  #toast{position:fixed;left:50%;bottom:36px;transform:translateX(-50%);background:var(--bg);border:1px solid var(--amber);color:var(--amber);padding:10px 18px;font-size:.85rem;opacity:0;transition:.25s;z-index:10;pointer-events:none;white-space:nowrap}
+  #toast.show{opacity:1}
+</style>
+</head>
+<body>
+<div class="crt"></div>
+<div class="vignette"></div>
+<div class="wrap">
+  <div class="sysbar">
+    <span>RENZOUSUS.COM — SYSTEM READY</span>
+    <span class="up">1UP&nbsp;&nbsp;002700</span>
+  </div>
+
+  <h1>RENZO PALMISANO<span class="cursor"></span></h1>
+  <div class="tagline">GAMES &middot; LEVELS &middot; LIGHT — PRESS START</div>
+
+  <ul class="menu" id="menu">
+    <li class="item sel" data-name="BLINKWARDEN"><span class="ptr">&#9658;</span> BLINKWARDEN <span class="dim">— blink-teleport side-scroller [UEFN]</span></li>
+    <li class="item" data-name="INVERT"><span class="ptr">&#9658;</span> INVERT <span class="dim">— gravity-flip platformer [DEMO]</span></li>
+    <li class="item" data-name="FADING LIGHT"><span class="ptr">&#9658;</span> FADING LIGHT <span class="dim">— PhD research prototype</span></li>
+    <li class="item" data-name="CATHEDRAL"><span class="ptr">&#9658;</span> CATHEDRAL <span class="dim">— gothic level study [UE 5.9]</span></li>
+    <li class="item" data-name="YOUTUBE" data-href="https://youtube.com/@RenzoPalmisano"><span class="ptr">&#9658;</span> YOUTUBE <span class="dim">— MegaLights + lighting shorts</span></li>
+    <li class="item" data-name="MAIN SITE" data-href="https://renzopalmisano.com"><span class="ptr">&#9658;</span> MAIN SITE <span class="dim">— renzopalmisano.com</span></li>
+  </ul>
+
+  <div class="hint">&#9650;&#9660; SELECT &nbsp;&middot;&nbsp; ENTER CONFIRM</div>
+
+  <div class="stats">
+    <span>HI-SCORE <b>001280</b></span>
+    <span>BLINKS <b>&#8734;</b></span>
+    <span>CREDITS <b>00</b></span>
+  </div>
+
+  <footer>&copy; 2027 R. PALMISANO — <a href="https://www.linkedin.com/in/renzousus">LINKEDIN</a> &middot; <a href="https://renzopalmisano.com/photography.html">PHOTOGRAPHY</a> &middot; <a href="https://youtube.com/@RenzoPalmisano">YOUTUBE</a></footer>
+</div>
+<div id="toast"></div>
+<script>
+  const items = Array.from(document.querySelectorAll('.item'));
+  let idx = 0;
+  const toast = document.getElementById('toast');
+  let toastTimer;
+
+  function render(){
+    items.forEach((el, i) => el.classList.toggle('sel', i === idx));
+  }
+  function activate(){
+    const el = items[idx];
+    const href = el.dataset.href;
+    if (href){ window.location.href = href; return; }
+    toast.textContent = '> ' + el.dataset.name + ' — PAGE COMING SOON';
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
+  }
+  items.forEach((el, i) => el.addEventListener('click', () => { idx = i; render(); activate(); }));
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowDown'){ idx = (idx + 1) % items.length; render(); e.preventDefault(); }
+    else if (e.key === 'ArrowUp'){ idx = (idx - 1 + items.length) % items.length; render(); e.preventDefault(); }
+    else if (e.key === 'Enter'){ activate(); }
+  });
+  render();
+</script>
+</body>
+</html>
