@@ -41,6 +41,8 @@
   footer{border-top:1px solid var(--line);padding-top:18px;font-size:.78rem;color:var(--dim)}
   footer a{color:var(--fg)}
   footer a:hover{text-shadow:0 0 8px rgba(200,164,92,.6)}
+  footer .flinks{margin-bottom:10px}
+  footer .fcopy{margin-top:3px}
   #toast{position:fixed;left:50%;bottom:36px;transform:translateX(-50%);background:var(--bg);border:1px solid var(--amber);color:var(--amber);padding:10px 18px;font-size:.85rem;opacity:0;transition:.25s;z-index:10;pointer-events:none;white-space:nowrap}
   #toast.show{opacity:1}
 </style>
@@ -69,7 +71,11 @@
     <span>CREDITS <b>00</b></span>
   </div>
 
-  <footer>&copy; 2027 R. PALMISANO — <a href="https://www.linkedin.com/in/renzousus">LINKEDIN</a> &middot; <a href="https://renzopalmisano.com">MAIN SITE</a> &middot; <a href="https://youtube.com/@RenzoPalmisano">YOUTUBE</a></footer>
+  <footer>
+    <div class="flinks"><a href="https://www.linkedin.com/in/renzousus">LINKEDIN</a> &middot; <a href="https://renzopalmisano.com">MAIN SITE</a> &middot; <a href="https://youtube.com/@RenzoPalmisano">YOUTUBE</a></div>
+    <div class="fcopy">&copy; 2027 Renzo Palmisano. All rights reserved.</div>
+    <div class="fcopy">Views expressed are my own.</div>
+  </footer>
 </div>
 <div id="toast"></div>
 <script>
